@@ -1,0 +1,19 @@
+*{
+    background-color: rgb(255, 255, 255);
+}
+
+#city-input{
+  
+    border-radius: 15px;
+    height: 30px;
+    background-color: rgb(209, 209, 209);
+    
+}
+
+#search-button{
+      cursor:progress;
+    border-radius: 15px;
+    height:34px;
+    background-color: rgb(182, 183, 183);
+    box-shadow:2px 2px 5px rgb(39, 37, 37) ;
+}
